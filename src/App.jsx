@@ -2,7 +2,7 @@ import Appname from "./component/Appname";
 import Addtodo from "./component/Addtodo";
 import "./App.css";
 import Todoitems from "./component/Todoitems";
-import Welcome from "./component/welcome";
+import Welcome from "./component/Welcome";
 import { useState } from "react";
 import { Todoiitems } from "./store/Todo-store";
 
